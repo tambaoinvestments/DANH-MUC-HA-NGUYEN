@@ -84,14 +84,14 @@ const App: React.FC = () => {
               </p>
               
               <div className="flex flex-col sm:flex-row gap-5 justify-center items-center relative z-10">
-                <a href="https://zalo.me/0896660061" target="_blank" rel="noopener noreferrer" className="w-full sm:w-auto bg-emerald-600/90 hover:bg-emerald-500 text-white font-bold py-4 px-10 rounded-2xl transition-all transform hover:-translate-y-1 shadow-[0_0_30px_rgba(16,185,129,0.3)] flex items-center justify-center gap-2 backdrop-blur-md">
+                <a href="https://zalo.me/0986014386" target="_blank" rel="noopener noreferrer" className="w-full sm:w-auto bg-emerald-600/90 hover:bg-emerald-500 text-white font-bold py-4 px-10 rounded-2xl transition-all transform hover:-translate-y-1 shadow-[0_0_30px_rgba(16,185,129,0.3)] flex items-center justify-center gap-2 backdrop-blur-md">
                   <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M18 9v3m0 0v3m0-3h3m-3 0h-3m-2-5a4 4 0 11-8 0 4 4 0 018 0zM3 20a6 6 0 0112 0v1H3v-1z" />
                   </svg>
                   Đăng Ký Tư Vấn
                 </a>
                 <a 
-                  href="https://zalo.me/0896660061" 
+                  href="https://zalo.me/0986014386" 
                   target="_blank" 
                   rel="noopener noreferrer"
                   className="w-full sm:w-auto bg-white/10 dark:bg-white/5 hover:bg-white/20 text-slate-800 dark:text-white font-bold py-4 px-10 rounded-2xl border border-slate-200/50 dark:border-white/10 transition-all transform hover:-translate-y-1 shadow-lg flex items-center justify-center gap-2 backdrop-blur-md"

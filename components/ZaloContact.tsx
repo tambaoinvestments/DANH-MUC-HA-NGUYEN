@@ -3,7 +3,7 @@ import React from 'react';
 const ZaloContact: React.FC = () => {
   return (
     <a 
-      href="https://zalo.me/0896660061" 
+      href="https://zalo.me/0986014386" 
       target="_blank" 
       rel="noopener noreferrer"
       className="fixed bottom-6 right-6 z-50 group"
